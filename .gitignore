@@ -1,0 +1,19 @@
+# Licensed WRDS/CRSP data: never commit
+data-raw/cache/
+data/scorecard_data.rds
+
+# Secrets
+.Renviron
+.pgpass
+
+# R / RStudio
+.Rhistory
+.RData
+.Rproj.user/
+rsconnect/
+renv/library/
+renv/staging/
+.Rproj.user
+.httr-oauth
+.DS_Store
+.quarto

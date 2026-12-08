@@ -1,0 +1,3 @@
+# Copy this file to .Renviron (which is git-ignored) and fill in your username.
+# Your WRDS password goes in ~/.pgpass, not here.
+WRDS_USER=your_wrds_username
