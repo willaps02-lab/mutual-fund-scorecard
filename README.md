@@ -118,9 +118,10 @@ renv.lock                 Package versions
 
 ## Deployment and licensing
 
-CRSP data is licensed to Villanova for academic use. `data/scorecard_data.rds`, `data-raw/cache/`, and `.Renviron` are in `.gitignore` and are never committed. The deployed app is kept unlisted.
+CRSP data is licensed to Villanova for academic use. `data/scorecard_data.rds`, `data-raw/cache/`, and `.Renviron` are in `.gitignore` and are never committed. The hosted app runs on simulated demo data; real results appear in the write-up and live demo.
 
 Deployed on **Posit Connect Cloud** (shinyapps.io stops taking new apps after December 31, 2026).
+Live app: https://01a253c5-26b9-ca78-b0b6-0311a2118d9b.share.connect.posit.cloud/
 
 ## Team roles
 
